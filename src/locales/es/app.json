@@ -1110,35 +1110,43 @@
           "t": "Mnemotécnico"
         },
         {
-          "d": "V1 — Septiembre de 2026",
+          "d": "V1",
           "t": "Envuelve e intercambia"
         },
         {
-          "d": "V1.1 — Octubre de 2026",
-          "t": "De oficina"
-        },
-        {
-          "d": "V2 — Octubre de 2026",
-          "t": "Comercio avanzado"
-        },
-        {
-          "d": "V2.1 — Octubre de 2026",
+          "d": "V2.1",
           "t": "TPV"
         },
         {
-          "d": "V3 — Noviembre de 2026",
+          "d": "V2.2 — Diciembre de 2026",
+          "t": "Iniciativa Hydra"
+        },
+        {
+          "d": "V2.3 — Diciembre de 2026",
+          "t": "eSIM privada"
+        },
+        {
+          "d": "V3 — Enero de 2027",
           "t": "Tarjeta"
         },
         {
-          "d": "V4 — Diciembre de 2026",
+          "d": "V3.1 — Q1 2027",
+          "t": "De oficina"
+        },
+        {
+          "d": "V3.2 — Q1 2027",
+          "t": "Comercio avanzado"
+        },
+        {
+          "d": "V4 — 2027",
           "t": "TGE"
         },
         {
-          "d": "2027",
+          "d": "2028",
           "t": "Gobernanza descentralizada"
         },
         {
-          "d": "2028",
+          "d": "2029",
           "t": "Transición DAO"
         }
       ]

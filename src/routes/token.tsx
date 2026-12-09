@@ -15,7 +15,7 @@ import kcsIcon from "@/assets/site/Icons/kucoin-token-kcs-logo.svg";
 import okbIcon from "@/assets/site/Icons/okb-okb-logo.svg";
 import floatingCoins from "@/assets/site/airdrop.png";
 import pieChart from "@/assets/site/pie_chart.png";
-import whitepaperPdf from "@/assets/documents/CEXT_Whitepaper_V2.pdf?url";
+import whitepaperPdf from "@/assets/documents/CEXT_White_paper_V4.pdf.asset.json";
 import heroCoin1 from "@/assets/site/Coins/Chimera-card-2-1.png";
 import heroCoin2 from "@/assets/site/Coins/Chimera-card-2-3.png";
 import heroCoin3 from "@/assets/site/Coins/Chimera-card-2-4.png";
@@ -265,7 +265,7 @@ function TokenPage() {
               <p className="display mt-1 text-[18px] md:text-[22px]" style={{ fontWeight: 300 }}>{t("token.airdrop.subtitle")}</p>
               <p className="mt-6 text-sm text-foreground/85">{t("token.airdrop.body")}</p>
               <a
-                href={whitepaperPdf}
+                href={whitepaperPdf.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex items-center justify-center rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.15em] transition-opacity duration-150 hover:opacity-80"
